@@ -275,7 +275,6 @@ Right now I'm primarily working on multi-tenant SaaS architecture and production
 | [**Baki-Bondhu**](https://github.com/beingmushfiq/Baki-Bondhu) | `Production Release` | v2.2.3 (Stable Release) — The Complete Voice-First Retail Ledger, Zero-Drift Minor-Unit Accounting & Cloud Recovery Engine (বাংলা: সংস্করণ ২.২.৩ (স্ট্যাবল রিলিজ) — প্রাকৃতিক বাংলা ভয়েস খাতা, পয়সা-ভিত্তিক নির্ভুল হিসাব, ক্লাউড ব্যাকআপ ও রিস্টোর ইঞ্জিন) | `2026-11-23` |
 | [**Baki-Bondhu**](https://github.com/beingmushfiq/Baki-Bondhu) | `Production Release` | v2.2.2 — In-App Update Redirect Parsing Fix, Mobile UI Clipping Polish & Fast Cloud Diagnostics (বাংলা: সংস্করণ ২.২.২ — ইন-অ্যাপ আপডেট পার্সিং ফিক্স, মোবাইল UI টেক্সট ক্লিপিং সমাধান ও দ্রুত ক্লাউড ব্যাকআপ ডায়াগনস্টিক) | `2026-11-22` |
 | [**Baki-Bondhu**](https://github.com/beingmushfiq/Baki-Bondhu) | `Production Release` | BakiBondhu v2.2.1 — কাস্টমার এডিট ও ডিলিট, ক্লাউড ব্যাকআপ ফিক্স এবং UI রিফাইনামেন্ট (English Title: BakiBondhu v2.2.1 — Customer Management, Cloud Backup Fix & UI Polish) | `2026-11-22` |
-| [**Baki-Bondhu**](https://github.com/beingmushfiq/Baki-Bondhu) | `Production Release` | v2.2.0 — Google Sign-In Fixed · Archive Zone · In-App Updates · Full Responsive UI | `2026-11-17` |
 <!-- RECENT_ACTIVITY:END -->
 
 <br />
